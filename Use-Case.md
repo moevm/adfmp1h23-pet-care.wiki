@@ -1,5 +1,5 @@
 # Макет пользовательского интерфейса
-![]()
+![](https://github.com/moevm/adfmp1h23-pet-care/blob/main/layout.png)
 ***
 # Сценарии использования
 
